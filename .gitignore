@@ -1,0 +1,53 @@
+# Archivos y carpetas de Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Compilación
+bin/
+obj/
+[Bb]uild/
+[Ll]og/
+
+# Archivos de paquetes
+*.nupkg
+*.snupkg
+packages/
+*.nuspec
+*.dll
+*.exe
+*.pdb
+
+# Archivos temporales
+*.tmp
+*.temp
+*.log
+
+# Archivos de usuario
+*.rsuser
+*.suo
+*.user
+*.userosscache
+
+# Archivos de configuración locales
+*.DotSettings.user
+
+# Archivos de publicación
+publish/
+
+# Archivos generados por tests
+TestResults/
+*.coverage
+*.coveragexml
+
+# Cache de VS Code (si usás)
+.vscode/
+
+# Archivos de sistema
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.swp
