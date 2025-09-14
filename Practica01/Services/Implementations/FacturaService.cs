@@ -1,6 +1,7 @@
 ﻿using Practica01.Data.Implementation;
 using Practica01.Data.Interfaces;
 using Practica01.Domain;
+using Practica01.Services.Interfaces;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -9,7 +10,7 @@ using System.Threading.Tasks;
 
 namespace Practica01.Services.Implementations
 {
-    public class FacturaService
+    public class FacturaService : IFacturaService
     {
         private IFacturaRepository _facturaRepository;
 

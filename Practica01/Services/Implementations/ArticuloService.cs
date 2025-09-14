@@ -10,7 +10,7 @@ using System.Threading.Tasks;
 
 namespace Practica01.Services.Implementations
 {
-    internal class ArticuloService : IArticuloService
+    public class ArticuloService : IArticuloService
     {
         private IArticuloRepository _articuloRepository;
 
